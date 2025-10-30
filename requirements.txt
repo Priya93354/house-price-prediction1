@@ -1,0 +1,8 @@
+Flask
+waitress
+joblib
+pandas
+scikit-learn
+xgboost
+numpy
+
